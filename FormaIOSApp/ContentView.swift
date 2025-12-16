@@ -1,21 +1,34 @@
-//
-//  ContentView.swift
-//  FormaIOSApp
-//
-//  Created by Matteo Bonnet on 15/12/2025.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        
+        ZStack {
+            
+            TabView {
+                Tab("Jedis", systemImage: "person.2.shield") {
+                    CharactersPage()
+                }
+
+
+                Tab("Star Ships", systemImage: "hare.fill") {
+                    StarShipsPage()
+                }
+
+
+                Tab("Account", systemImage: "person.crop.circle.fill") {
+                    AccountPage()
+                }
+            }
+            
         }
-        .padding()
+        
+        
+
+
+        
+        
     }
 }
 
